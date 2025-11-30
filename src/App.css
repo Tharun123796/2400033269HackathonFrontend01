@@ -1,0 +1,67 @@
+/* App.module.css - no global styles, component-scoped only */
+
+.container {
+  width: 100%;
+  max-width: none; 
+  margin: 0;       /* remove auto centering */
+  padding: 2rem;
+}
+.fullPage {
+  width: 100vw;    /* viewport width */
+  height: 100vh;   /* viewport height */
+  margin: 0;
+  padding: 0;
+}
+
+
+
+.header {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  transition: filter 300ms;
+  will-change: filter;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+
+.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+.card {
+  padding: 2em;
+  background-color: white;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  text-align: left;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.text {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.footer {
+  margin-top: 3rem;
+}
+
+.readDocs {
+  color: #888;
+  font-size: 0.9rem;
+}
